@@ -32,18 +32,9 @@ An intelligent software system that uses **Natural Language Processing (NLP)** a
 
 ## 🚀 Live Demo
 
-[Click here to view live demo](#) *(Add your GitHub Pages link here)*
+[Click here to view live demo](#) *((https://github.com/coder-soumyadip29/exam-question-analyzer))*
 
-## 📸 Screenshots
 
-### Dashboard View
-![Dashboard](screenshots/dashboard.png)
-
-### Analysis Results
-![Analysis](screenshots/analysis.png)
-
-### Predictions
-![Predictions](screenshots/predictions.png)
 
 ## 🛠️ Technology Stack
 
@@ -227,9 +218,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- GitHub: [ coder-soumyadip29 ](https://github.com/coder-soumyadip29)
+- LinkedIn: [Soumyadip Dey](https://www.linkedin.com/in/soumyadip-dey-418750321/)
+- Email: kutidey00677@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -237,13 +228,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Mozilla PDF.js for PDF processing
 - The open-source community for inspiration
 - All contributors and users
-
-## 📞 Support
-
-If you have any questions or need help:
-- 📧 Email: support@example.com
-- 💬 Open an [Issue](https://github.com/yourusername/exam-question-analyzer/issues)
-- 📖 Check the [Wiki](https://github.com/yourusername/exam-question-analyzer/wiki)
 
 ## ⭐ Star History
 
